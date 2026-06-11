@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4f1ec;
+  --foreground: #1a1a1a;
+  --riles-maroon: #7b1113;
+  --riles-maroon-dark: #5a0c0e;
+  --riles-gold: #d4a017;
+  --riles-gold-light: #f5c842;
+  --priority-med: #f59e0b;
+  --priority-low: #16a34a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-riles-maroon: var(--riles-maroon);
+  --color-riles-maroon-dark: var(--riles-maroon-dark);
+  --color-riles-gold: var(--riles-gold);
+  --color-riles-gold-light: var(--riles-gold-light);
+  --color-priority-med: var(--priority-med);
+  --color-priority-low: var(--priority-low);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
